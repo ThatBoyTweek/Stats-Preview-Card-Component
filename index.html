@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Stats preview card component</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Lexend+Deca:wght@400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <div class="card">
+      <div class="card__content">
+        <h1 class="card__title">Get <span class="accent">insights</span> that help your business grow.</h1>
+        
+        <p class="card__description">
+          Discover the benefits of data analytics and make better decisions regarding revenue, customer 
+          experience, and overall efficiency.
+        </p>
+
+        <div class="card__stats">
+          <div class="stat">
+            <div class="stat__number">10k+</div>
+            <div class="stat__label">companies</div>
+          </div>
+          <div class="stat">
+            <div class="stat__number">314</div>
+            <div class="stat__label">templates</div>
+          </div>
+          <div class="stat">
+            <div class="stat__number">12M+</div>
+            <div class="stat__label">queries</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card__image">
+        <picture>
+          <source media="(min-width: 768px)" srcset="./images/image-header-desktop.jpg">
+          <img src="./images/image-header-mobile.jpg" alt="Team working together in a modern office environment">
+        </picture>
+      </div>
+    </div>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">ThatBoyTweek</a>.
+  </footer>
+</body>
+</html>
